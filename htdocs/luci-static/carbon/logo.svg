@@ -47,13 +47,11 @@
     <!-- 机身高光 -->
     <path d="M7 42 Q32 39 57 42" fill="none" stroke="#FFFFFF" stroke-width="0.8" opacity="0.3"/>
 
-    <!-- 绿色指示灯带：7 颗等距（间隔 2.6），以 32 居中，cy=43，带绿色微光晕 -->
-    <circle cx="24.2" cy="43" r="0.9" fill="#00FF66" filter="url(#glow)"/>
-    <circle cx="26.8" cy="43" r="0.9" fill="#00FF66" filter="url(#glow)"/>
-    <circle cx="29.4" cy="43" r="0.9" fill="#00FF66" filter="url(#glow)"/>
-    <circle cx="32"   cy="43" r="0.9" fill="#00FF66" filter="url(#glow)"/>
-    <circle cx="34.6" cy="43" r="0.9" fill="#00FF66" filter="url(#glow)"/>
-    <circle cx="37.2" cy="43" r="0.9" fill="#00FF66" filter="url(#glow)"/>
-    <circle cx="39.8" cy="43" r="0.9" fill="#00FF66" filter="url(#glow)"/>
+    <!-- 绿色指示灯带：5 颗等距（间隔 3），以 32 居中，cy=43，带绿色微光晕 -->
+    <circle cx="26" cy="43" r="0.9" fill="#00FF66" filter="url(#glow)"/>
+    <circle cx="29" cy="43" r="0.9" fill="#00FF66" filter="url(#glow)"/>
+    <circle cx="32" cy="43" r="0.9" fill="#00FF66" filter="url(#glow)"/>
+    <circle cx="35" cy="43" r="0.9" fill="#00FF66" filter="url(#glow)"/>
+    <circle cx="38" cy="43" r="0.9" fill="#00FF66" filter="url(#glow)"/>
   </g>
 </svg>
